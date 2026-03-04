@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fotogalerij</title>
+    <link rel="stylesheet" href="custom_css/main.css">
+    <link rel="stylesheet" href="node_modules/bootstrap/dist/css/bootstrap.min.css">
+    <script src="node_modules/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
+</head>
+<body>
+    <nav class="navbar navbar-expand-sm bg-dark navbar-dark">
+        <div class="container-fluid">
+            <ul class="navbar-nav">
+                <li class="nav-item">
+                    <a class="nav-link" href="overMij.html">Over mij</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="contact.html">Contact</a>
+                </li>
+            </ul>
+        </div>
+    </nav>
+    
+<div id="kunst" class="container pt-5 carousel slide" data-bs-ride="carousel">
+
+    <div class="carousel-indicators">
+      <button type="button" data-bs-target="#kunst" data-bs-slide-to="0" class="active"></button>
+      <button type="button" data-bs-target="#kunst" data-bs-slide-to="1"></button>
+      <button type="button" data-bs-target="#kunst" data-bs-slide-to="2"></button>
+    </div>
+    
+    <div class="carousel-inner">
+      <div class="carousel-item active">
+        <img src="media/aus.webp" alt="Australië" class="d-block" style="width:100%">
+      </div>
+      <div class="carousel-item">
+        <img src="media/bloemen.jpeg" alt="Bloemen" class="d-block" style="width:100%">
+      </div>
+      <div class="carousel-item">
+        <img src="media/schaap.avif" alt="Schapen" class="d-block" style="width:100%">
+      </div>
+    </div>
+    
+    <button class="carousel-control-prev" type="button" data-bs-target="#kunst" data-bs-slide="prev">
+      <span class="carousel-control-prev-icon"></span>
+    </button>
+    <button class="carousel-control-next" type="button" data-bs-target="#kunst" data-bs-slide="next">
+      <span class="carousel-control-next-icon"></span>
+    </button>
+  </div>
+
+</body>
+</html>
